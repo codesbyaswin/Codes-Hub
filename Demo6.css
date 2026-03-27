@@ -1,0 +1,45 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* #parent{
+     border: 2px solid white;
+    height: 400px;
+    width: 1000px;
+} */
+.child1,.child2,.child3{
+    border: 1px solid red;
+    height: 200px;
+    width: 1000px;
+}
+.child2{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+#child4{
+    border: 1px solid white;
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    background-image: url("https://logopie.com/wp-content/uploads/2015/03/ashok-chakra-e1426766122112.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.child1{
+    background-color: orange;
+}
+.child3{
+    background-color: green;
+}

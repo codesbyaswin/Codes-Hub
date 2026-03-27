@@ -1,0 +1,64 @@
+nav {
+    border: 1px solid red;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: none;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.804), white);
+}
+
+.child1,
+.child2 {
+    border: 1px solid red;
+    height: 100px;
+    border: none;
+}
+
+.child1 {
+    width: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.child2 {
+    width: 50%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+img {
+    height: 90%;
+    width: 90%;
+    mix-blend-mode: multiply;
+}
+
+h1:hover {
+    color: aliceblue;
+}
+
+@media screen and (min-width: 0px) and (max-width: 910px) {
+    .watch {
+        display: none;
+    }
+}
+
+@media screen and (min-width: 0px) and (max-width: 730px) {
+    .mac {
+        display: none;
+    }
+}
+
+@media screen and (min-width: 0px) and (max-width: 650px) {
+    .iphone {
+        display: none;
+    }
+}
+
+@media screen and (min-width: 0px) and (max-width: 430px) {
+    .store {
+        display: none;
+    }
+}

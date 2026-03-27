@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // let sports =
+        // {
+        //     name: "cricket",
+        //     players: 11,
+        //     isTeamsport: true
+        // }
+        // console.log(sports)
+        // Object.freeze(sports)
+        // console.log(Object.isFrozen(sports))
+        let hello =
+        {
+            name:"hello",
+            age:23,
+            isMarried:true
+        }
+        console.log(hello)
+        Object.seal(hello.name="arjun")
+        console.log(hello)
+        console.log(Object.isSealed(hello))
+    </script>
+</body>
+
+</html>
